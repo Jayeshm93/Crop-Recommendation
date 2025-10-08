@@ -1,0 +1,42 @@
+{
+    "model_type": "RandomForestClassifier",
+    "version": "v1.0",
+    "metrics": {
+        "accuracy": 0.9954545454545455
+    },
+    "inputs": [
+        "N (ppa)",
+        "P (ppa)",
+        "K (ppa)",
+        "temp (C)",
+        "humidity (RH C)",
+        "ph",
+        "rainfall"
+    ],
+    "outputs": [
+        "apple",
+        "banana",
+        "blackgram",
+        "chickpea",
+        "coconut",
+        "coffee",
+        "cotton",
+        "grapes",
+        "jute",
+        "kidneybeans",
+        "lentil",
+        "maize",
+        "mango",
+        "mothbeans",
+        "mungbean",
+        "muskmelon",
+        "orange",
+        "papaya",
+        "pigeonpeas",
+        "pomegranate",
+        "rice",
+        "watermelon"
+    ],
+    "feature_count": 7,
+    "training_samples": 2200
+}

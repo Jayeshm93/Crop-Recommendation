@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crop Recommendation</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <div class="img"></div>
+
+    <div class="container">
+        <h1>🌾 Crop Recommendation</h1>
+        <p>Enter your field's details to get the best crop recommendation:</p>
+
+        <form class="form" onsubmit="return false;">
+            <div class="row">
+                <div class="col">
+                    <h2>Nitrogen (ppa)</h2>
+                    <input class="views" type="number" id="uiN" value="90" min="0">
+                    <h2>Potassium (ppa)</h2>
+                    <input class="views" type="number" id="uiK" value="43" min="0">
+                </div>
+
+                <div class="col">
+                    <h2>Phosphorus (ppa)</h2>
+                    <input class="views" type="number" id="uiP" value="42" min="0">
+                    <h2>Temperature (°C)</h2>
+                    <input class="views" type="number" id="uiTemp" value="25" step="0.1">
+                </div>
+
+                <div class="col">
+                    <h2>Humidity (RH %)</h2>
+                    <input class="views" type="number" id="uiH" value="80" step="0.1" min="0" max="100">
+                    <h2>Soil pH</h2>
+                    <input class="views" type="number" id="uiPh" value="6.5" step="0.1" min="0" max="14">
+                </div>
+            </div>
+
+            <div>
+                <h2>Rainfall (mm)</h2>
+                <input class="views" type="number" id="uiR" value="200" step="0.1" min="0">
+            </div>
+
+            <div>
+                <button class="submit" type="button" onclick="onClickedEstimateYeild()">Crop Recommend</button>
+                <div id="uiCropReccommend" class="result"><h2></h2></div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+
